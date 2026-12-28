@@ -4,8 +4,8 @@ This project adds an object-conditioned audio head to **SAMOT** for audio-visual
 
 
 During synthetic training, we pair two six-frame clips and keep the composite video fixed. With **A only**, only object A has a nonempty target mask. With **B only**, only B has a nonempty target. With **A+B**, both are targets. We use audio from the original clips, which can contain background sounds. Training alternates between real clips and these synthetic pairs.
-![Teaser] (docs/teaser.png)
-![Overall Architecture] (docs/overall_architecture_v1.png)
+![Teaser](docs/teaser.png)
+![Overall Architecture](docs/ovrall_architecture_v1.png)
 
 ## Setup
 
