@@ -4,6 +4,8 @@ This project adds an object-conditioned audio head to **SAMOT** for audio-visual
 
 
 During synthetic training, we pair two six-frame clips and keep the composite video fixed. With **A only**, only object A has a nonempty target mask. With **B only**, only B has a nonempty target. With **A+B**, both are targets. We use audio from the original clips, which can contain background sounds. Training alternates between real clips and these synthetic pairs.
+![Teaser] (docs/teaser.png)
+![Overall Architecture] (docs/overall_architecture_v1.png)
 
 ## Setup
 
@@ -89,13 +91,14 @@ PEAV_DEVICE=cuda bash scripts/run.sh predict \
 
 The JSON contains frame timestamps sampled at 1 Hz, category IDs, track scores, and per-frame COCO RLE masks. Missing masks are stored as `null`. Use `pycocotools.mask.decode` to render masks.
 
+
 ## Citation and Acknowledgements
 
 This project builds on [SAMOT](https://arxiv.org/abs/2608.08147), [AVIS](https://github.com/ruohaoguo/avis), [DINOv3](https://github.com/facebookresearch/dinov3), [PE-AV](https://huggingface.co/facebook/pe-av-base), and VGGish. The [SAMOT BibTeX entry](https://github.com/happylife-pk/SAMOT/blob/v1.0.1/CITATION.bib) is provided by the SAMOT authors. Project citation metadata will be added when the manuscript details are available.
 
-## License
+<!-- ## License
 
 The official SAMOT dependency is distributed by its authors under the
 [upstream license](https://github.com/happylife-pk/SAMOT/blob/v1.0.1/LICENSE)
 with [third-party notices](https://github.com/happylife-pk/SAMOT/blob/v1.0.1/THIRD_PARTY_NOTICES.md).
-The frame-aligned audio adapter retains attribution in [NOTICE.md](NOTICE.md). Upstream model weights and AVISeg data follow their distributors' terms. A separate license for the new project code and head checkpoint has not been assigned.
+The frame-aligned audio adapter retains attribution in [NOTICE.md](NOTICE.md). Upstream model weights and AVISeg data follow their distributors' terms. A separate license for the new project code and head checkpoint has not been assigned. -->
